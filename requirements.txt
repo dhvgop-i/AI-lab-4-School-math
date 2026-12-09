@@ -1,0 +1,13 @@
+# Python 3.12. Local / CPU part: data split, answer normalizer, code executor, synthetic data, SFT sets,
+# scoring, submissions, tests and the analysis cells of the notebooks.
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+ipykernel==7.4.0
+pytest==9.2.0
+
+# GPU part (Kaggle, T4 x2). The notebooks install it themselves in the setup cell (0.4); vLLM and Unsloth need
+# different torch builds, so each notebook uses one of the two stacks. Versions of the runs:
+#   notebooks 01-02 (inference, Qwen3 teacher):  vllm==0.34.0  torch==2.14.0
+#   notebooks 03-04 (LoRA training, inference):  unsloth==2026.12.4  unsloth_zoo==2026.12.3  torch==2.11.0
+#                                                transformers==5.17.0  peft==0.21.2  trl==1.15.0  datasets
